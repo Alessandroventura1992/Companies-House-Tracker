@@ -3586473,5 +3586473,18 @@
     "officers": [],
     "pscs": [],
     "fetched_at": "2026-08-29T00:07:16.499630"
+  },
+  "17625451": {
+    "company_number": "17625451",
+    "company_name": "BAILEE GROUP LTD",
+    "date_of_creation": "2026-12-09",
+    "company_status": "active",
+    "sic_codes": [
+      "62012"
+    ],
+    "registered_address": "36 St Johns Road, Bathwick, Bath, BA26PX",
+    "officers": [],
+    "pscs": [],
+    "fetched_at": "2026-12-09T06:11:24.916042"
   }
 }
